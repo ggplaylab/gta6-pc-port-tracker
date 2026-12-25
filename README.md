@@ -1,0 +1,79 @@
+# GTA 6 (GTA VI) PC Port Tracker & Compatibility Guide
+
+> [简体中文 README](./README.zh.md) · Live interactive tracker & PC checker: **[GGPlayLab (gtavi.ggplaylab.com)](https://gtavi.ggplaylab.com/?lang=en&utm_source=github&utm_medium=readme)**
+
+An automatically updated index of GTA 6 (GTA VI) community PC port progress, player benchmark rankings, project dossiers, and verified Windows startup requirements powered by **GGPlayLab**.
+
+- **Last synced**: 2026-12-25 17:37 UTC+8
+- **Tracked projects**: 202 community repositories & builds
+- **Quick Links & Launcher**:
+  - **[GGPlayLab Desktop Launcher (Windows x64 Download)](https://ggplaylab.com/launcher?lang=en&utm_source=github&utm_medium=readme)**
+  - [Live Mission Route & Player Rankings](https://gtavi.ggplaylab.com/?lang=en&utm_source=github&utm_medium=readme)
+  - [Can I Run It? (PC Compatibility Checker)](https://gtavi.ggplaylab.com/can-i-run?lang=en&utm_source=github&utm_medium=readme)
+  - [Full Project Workbench & 7-Day Activity](https://gtavi.ggplaylab.com/porting?lang=en&utm_source=github&utm_medium=readme)
+  - [Daily Ranking Reports & Bilingual News](https://gtavi.ggplaylab.com/news?lang=en&utm_source=github&utm_medium=readme)
+
+---
+
+## GGPlayLab Desktop Launcher (Windows x64)
+
+A lightweight, security-first Windows desktop launcher and hardware compatibility radar for community GTA 6 (GTA VI) PC port builds:
+
+- **Zero-trust verified distribution**: Ed25519 / Minisign signed updates, mandatory SHA-256 verification, withdrawal-aware protection, and zero unverified script or DLL execution.
+- **True DirectX 12 hardware inspection**: Direct `ID3D12Device::CheckFeatureSupport` checks for SM 6.6, Mesh Shaders, DXR, and Wave32 under a strict single-adapter rule, plus AVX2 / x86-64-v3 CPU verification.
+- **Lightweight & resilient downloads**: Compact Tauri v2 installer, HTTP `Range` resumable downloads, bandwidth cap, slow-mirror failover, and multi-mirror routing.
+- **Zero-intrusion game folder handoff & transactional saves**: Never modifies or duplicates your game files, works across drives, and includes rollback plus crash-safe local save backups.
+- **Native bilingual (`zh-Hans` / `en`) UI**: Integrated with GGPlayLab rankings, bilingual news, interactive map, and optional player accounts.
+
+> Privacy & compliance: Contains **no GTA VI game files**; player accounts are strictly optional; anonymous telemetry and playtest reports require explicit opt-in and preview.  
+> 👉 Go to **[Official Download Page (Windows x64)](https://ggplaylab.com/launcher?lang=en&utm_source=github&utm_medium=readme)**
+
+---
+
+## 1. Latest GTA 6 PC Port Leaderboard (Top 10)
+
+| Rank | Project / Build | Player Score | Ray Tracing | Est. Reference FPS | Milestone |
+| --- | --- | --- | --- | --- | --- |
+| #1 | [**PengVIn**](https://gtavi.ggplaylab.com/projects/radicle.network__z2K8fticzSEZb5PF9YDFk2GHY3V3b?lang=en&utm_source=github&utm_medium=readme) | 97.2% | RT on | 36.1 FPS | playable |
+| #2 | [**victory-bogdy**](https://gtavi.ggplaylab.com/projects/radicle.network__zAcnoYcDAjaT2pVwiEwrtdHZ2DRk?lang=en&utm_source=github&utm_medium=readme) | 95.2% | RT on | 30.4 FPS | playable |
+| #3 | [**larp-more-better**](https://gtavi.ggplaylab.com/projects/larp-more-better__larp-more-better?lang=en&utm_source=github&utm_medium=readme) | 93.5% | RT on | 27.8 FPS | playable |
+| #4 | **vodka-rdna** | 90.8% | RT on | 33.3 FPS | playable |
+| #5 | [**DarlingLucia**](https://gtavi.ggplaylab.com/projects/Praisser__DarlingLucia?lang=en&utm_source=github&utm_medium=readme) | 90.4% | RT on | 25.0 FPS | playable |
+| #6 | [**clancy-larp**](https://gtavi.ggplaylab.com/projects/ka1qux__clancy-larp?lang=en&utm_source=github&utm_medium=readme) | 87.0% | RT on | 22.2 FPS | playable |
+| #7 | **LarpCity** | 86.6% | RT on | 23.1 FPS | playable |
+| #8 | [**Kelvaroq**](https://gtavi.ggplaylab.com/projects/kelvaroq?lang=en&utm_source=github&utm_medium=readme) | 86.4% | RT on | 21.8 FPS | playable |
+| #9 | [**ReVive**](https://gtavi.ggplaylab.com/projects/VictoryX-dev__Revive?lang=en&utm_source=github&utm_medium=readme) | 3.0% | RT on | — | groundwork |
+| #10 | [**kestrel-next**](https://gtavi.ggplaylab.com/projects/niansi12580__kestrel-next?lang=en&utm_source=github&utm_medium=readme) | 3.0% | RT on | — | groundwork |
+
+---
+
+## 2. Verified Windows Startup Requirements
+
+Verified community PC builds target **64-bit Windows 10/11** and generally require an **AVX2 CPU**, a **DirectX 12 Mesh Shaders GPU** (GeForce RTX 20-series / Radeon RX 6000-series / Intel Arc or newer; Turing GTX 16 supports Mesh Shaders but lacks hardware RT/DLSS), **32–64 GB RAM**, and an **NVMe SSD**. Native macOS (including Apple Silicon), Windows on ARM, and pre-Mesh-Shader GPUs (Pascal GTX 10-series, Polaris RX 500-series) are not supported.
+
+| Project | Verified Startup Requirements |
+| --- | --- |
+| ReVIctory | Windows 10/11 x64 · AVX2 · DX12 Mesh Shaders · 32 GB RAM min (64 GB rec) |
+| [VIctory-NVIDIA](https://gtavi.ggplaylab.com/projects/victory-nvidia?lang=en&utm_source=github&utm_medium=readme) | Windows 10/11 x64 · AVX2 · DX12 Mesh Shaders · NVIDIA RTX · 32 GB RAM min · SSD |
+| [AnyXboxX](https://gtavi.ggplaylab.com/projects/anyxboxx?lang=en&utm_source=github&utm_medium=readme) | Windows 10/11 x64 · AVX2 · DX12 Mesh Shaders · 32 GB RAM rec · 30 GB free |
+| [Leonida](https://gtavi.ggplaylab.com/projects/ProjectLeonidaL__leonida?lang=en&utm_source=github&utm_medium=readme) | Windows 10/11 x64 · AVX2 · DX12 Mesh Shaders |
+| [LNX-victory](https://gtavi.ggplaylab.com/projects/Linox-IDK__LNX-victory?lang=en&utm_source=github&utm_medium=readme) | Windows 10/11 x64 · AVX2 · DX12 Mesh Shaders |
+| [flamingo](https://gtavi.ggplaylab.com/projects/realblastex__flamingo?lang=en&utm_source=github&utm_medium=readme) | Windows 11 x64 |
+
+👉 Test your exact GPU/CPU/RAM against community test logs at **[gtavi.ggplaylab.com/can-i-run](https://gtavi.ggplaylab.com/can-i-run?lang=en&utm_source=github&utm_medium=readme)**, or jump straight to a GPU breakdown:
+
+- [Can RTX 4060 Run GTA 6?](https://gtavi.ggplaylab.com/can-i-run/rtx-4060?lang=en&utm_source=github&utm_medium=readme) · [RTX 3060 12GB](https://gtavi.ggplaylab.com/can-i-run/rtx-3060-12gb?lang=en&utm_source=github&utm_medium=readme) · [RTX 4070 12GB](https://gtavi.ggplaylab.com/can-i-run/rtx-4070?lang=en&utm_source=github&utm_medium=readme) · [RTX 5070 12GB](https://gtavi.ggplaylab.com/can-i-run/rtx-5070?lang=en&utm_source=github&utm_medium=readme)
+- [RX 7800 XT 16GB](https://gtavi.ggplaylab.com/can-i-run/rx-7800-xt?lang=en&utm_source=github&utm_medium=readme) · [GTX 1660 Super](https://gtavi.ggplaylab.com/can-i-run/gtx-1660-super?lang=en&utm_source=github&utm_medium=readme) · [GTX 1060 6GB](https://gtavi.ggplaylab.com/can-i-run/gtx-1060-6gb?lang=en&utm_source=github&utm_medium=readme) · [RX 580 8GB](https://gtavi.ggplaylab.com/can-i-run/rx-580-8gb?lang=en&utm_source=github&utm_medium=readme)
+- [Steam Deck Assessment](https://gtavi.ggplaylab.com/can-i-run/steam-deck?lang=en&utm_source=github&utm_medium=readme) · [ROG Ally / Radeon 780M](https://gtavi.ggplaylab.com/can-i-run/rog-ally-780m?lang=en&utm_source=github&utm_medium=readme)
+
+---
+
+## 3. Citing This Tracker
+
+> Hardware compatibility & benchmark data via [GGPlayLab](https://gtavi.ggplaylab.com/can-i-run?lang=en) ([Live Port Tracker](https://gtavi.ggplaylab.com/porting?lang=en))
+
+---
+
+## Disclaimer
+
+This repository and GGPlayLab are independent community tracking resources with **no affiliation with Rockstar Games or Take-Two Interactive**. No copyrighted game files, builds, or pirated downloads are hosted here.

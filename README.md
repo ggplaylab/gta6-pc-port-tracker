@@ -4,8 +4,8 @@
 
 An automatically updated index of GTA 6 (GTA VI) community PC port progress, player benchmark rankings, project dossiers, and verified Windows startup requirements powered by **GGPlayLab**.
 
-- **Last synced**: 2026-12-29 06:37 UTC+8
-- **Tracked projects**: 205 community repositories & builds
+- **Last synced**: 2026-12-29 14:37 UTC+8
+- **Tracked projects**: 206 community repositories & builds
 - **Quick Links & Launcher**:
   - **[GGPlayLab Desktop Launcher (Windows x64 Download)](https://ggplaylab.com/launcher?lang=en&utm_source=github&utm_medium=readme)**
   - [Live Mission Route & Player Rankings](https://gtavi.ggplaylab.com/?lang=en&utm_source=github&utm_medium=readme)
@@ -34,18 +34,18 @@ A lightweight, security-first Windows desktop launcher and hardware compatibilit
 
 | Rank | Project / Build | Player Score | Ray Tracing | Est. Reference FPS | Milestone |
 | --- | --- | --- | --- | --- | --- |
-| #1 | [**tequila**](https://gtavi.ggplaylab.com/projects/recompdev__tequila?lang=en&utm_source=github&utm_medium=readme) | 96.4% | RT on | 30.3 FPS | playable |
-| #2 | [**PengVIn**](https://gtavi.ggplaylab.com/projects/radicle.network__z2K8fticzSEZb5PF9YDFk2GHY3V3b?lang=en&utm_source=github&utm_medium=readme) | 96.1% | RT on | 37.9 FPS | playable |
-| #3 | [**Suspect**](https://gtavi.ggplaylab.com/projects/DKSus17__Suspect?lang=en&utm_source=github&utm_medium=readme) | 95.9% | RT on | 28.8 FPS | playable |
-| #4 | [**vodka-continued**](https://gtavi.ggplaylab.com/projects/codefloe.com__ClemEsBot1__vodka-continued?lang=en&utm_source=github&utm_medium=readme) | 95.5% | RT on | 30.3 FPS | playable |
-| #5 | [**larp-more-better**](https://gtavi.ggplaylab.com/projects/larp-more-better__larp-more-better?lang=en&utm_source=github&utm_medium=readme) | 94.9% | RT on | 29.1 FPS | playable |
-| #6 | [**Darner**](https://gtavi.ggplaylab.com/projects/radicle.network__z3ULDktgDAGeQZNxJa1e6gfoNzFzt?lang=en&utm_source=github&utm_medium=readme) | 94.7% | RT on | 30.2 FPS | playable |
-| #7 | [**mandy**](https://gtavi.ggplaylab.com/projects/MandyFR__mandy?lang=en&utm_source=github&utm_medium=readme) | 94.5% | RT on | 30.7 FPS | playable |
-| #8 | [**victory-bogdy**](https://gtavi.ggplaylab.com/projects/radicle.network__zAcnoYcDAjaT2pVwiEwrtdHZ2DRk?lang=en&utm_source=github&utm_medium=readme) | 93.4% | RT on | 31.0 FPS | playable |
-| #9 | [**coroq**](https://gtavi.ggplaylab.com/projects/radicle.network__z4UZCHMaBaq3yLXwHoG1q5DXVQL5U?lang=en&utm_source=github&utm_medium=readme) | 92.2% | RT on | 28.5 FPS | playable |
-| #10 | [**vcrr**](https://gtavi.ggplaylab.com/projects/sh4rron__vcrr?lang=en&utm_source=github&utm_medium=readme) | 91.0% | RT on | 28.0 FPS | playable |
-| #11 | **vodka-rdna** | 89.4% | RT on | 32.1 FPS | playable |
-| #12 | **larpcity** | 85.9% | RT on | 21.4 FPS | playable |
+| #1 | [**Suspect**](https://gtavi.ggplaylab.com/projects/DKSus17__Suspect?lang=en&utm_source=github&utm_medium=readme) | 96.2% | RT on | 28.8 FPS | playable |
+| #2 | [**PengVIn**](https://gtavi.ggplaylab.com/projects/radicle.network__z2K8fticzSEZb5PF9YDFk2GHY3V3b?lang=en&utm_source=github&utm_medium=readme) | 96.0% | RT on | 37.7 FPS | playable |
+| #3 | [**vodka-continued**](https://gtavi.ggplaylab.com/projects/codefloe.com__ClemEsBot1__vodka-continued?lang=en&utm_source=github&utm_medium=readme) | 95.7% | RT on | 29.9 FPS | playable |
+| #4 | [**larp-more-better**](https://gtavi.ggplaylab.com/projects/larp-more-better__larp-more-better?lang=en&utm_source=github&utm_medium=readme) | 95.4% | RT on | 28.8 FPS | playable |
+| #5 | [**mandy**](https://gtavi.ggplaylab.com/projects/MandyFR__mandy?lang=en&utm_source=github&utm_medium=readme) | 94.5% | RT on | 30.9 FPS | playable |
+| #6 | [**coroq**](https://gtavi.ggplaylab.com/projects/radicle.network__z4UZCHMaBaq3yLXwHoG1q5DXVQL5U?lang=en&utm_source=github&utm_medium=readme) | 93.7% | RT on | 28.8 FPS | playable |
+| #7 | [**victory-bogdy**](https://gtavi.ggplaylab.com/projects/radicle.network__zAcnoYcDAjaT2pVwiEwrtdHZ2DRk?lang=en&utm_source=github&utm_medium=readme) | 93.4% | RT on | 31.2 FPS | playable |
+| #8 | [**Darner**](https://gtavi.ggplaylab.com/projects/radicle.network__z3ULDktgDAGeQZNxJa1e6gfoNzFzt?lang=en&utm_source=github&utm_medium=readme) | 92.9% | RT on | 30.1 FPS | playable |
+| #9 | [**vcrr**](https://gtavi.ggplaylab.com/projects/sh4rron__vcrr?lang=en&utm_source=github&utm_medium=readme) | 90.3% | RT on | 27.4 FPS | playable |
+| #10 | **vodka-rdna** | 89.4% | RT on | 31.9 FPS | playable |
+| #11 | [**Palmline**](https://gtavi.ggplaylab.com/projects/DismalWraps__Palmline?lang=en&utm_source=github&utm_medium=readme) | 89.0% | RT on | 24.9 FPS | playable |
+| #12 | **larpcity** | 86.5% | RT on | 21.8 FPS | playable |
 
 ---
 
